@@ -4,5 +4,4 @@ An agentic generative AI- just kidding, this is plain old hybrid collaborative f
 
 ## Architecture Diagram
 
-![architecture-diagram](resources/hci-donahue-compare.svg)
-
+![architecture-diagram](https://raw.githubusercontent.com/ByItsCover/.github/main/profile/resources/hci-donahue-compare.svg)
