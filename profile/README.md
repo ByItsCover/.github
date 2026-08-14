@@ -1,6 +1,8 @@
 # By Its Cover
 
-An agentic generative AI- just kidding. This is plain old hybrid collaborative filtering used to judge a books by, you guessed it, their covers
+An agentic generative AI- just kidding.
+
+This is plain old hybrid collaborative filtering used to judge books by, you guessed it, their covers
 
 ## Architecture Diagram
 
